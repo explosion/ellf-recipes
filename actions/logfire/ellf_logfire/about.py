@@ -1,0 +1,8 @@
+__title__ = "ellf_logfire"
+__name__ = "ellf_logfire"
+__version__ = "0.1.0"
+__summary__ = "Import data from Pydantic Logfire into Ellf"
+__uri__ = "https://github.com/explosion/ellf-recipes"
+__author__ = "Trevor Beers"
+__email__ = ""
+__license__ = "MIT"

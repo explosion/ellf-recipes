@@ -1,0 +1,5 @@
+# Requirements for local development, which aren't installed into the recipe
+# image. The base recipes image already includes the SDK, and the SDK installs
+# httpx.
+ellf-recipes-sdk >= 1.3.0
+pytest
