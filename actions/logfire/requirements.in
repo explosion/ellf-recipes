@@ -1,0 +1,6 @@
+# These requirements are installed into the recipe image when you publish the
+# package. Only list what the base recipes image doesn't include, because every
+# package listed here is installed again.
+#
+# This recipe only needs httpx and `ellf-recipes-sdk`, which the image already
+# includes, so there's nothing to install.

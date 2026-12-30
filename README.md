@@ -86,6 +86,14 @@ included notebooks.
 
 ## 🍳 Recipes
 
+### Actions
+
+Actions run once and then stop, for example to import data or train a model.
+
+| Recipe | Description |
+| ------ | ----------- |
+| [`logfire_import`](actions/logfire) | Imports data from [Pydantic Logfire](https://pydantic.dev/logfire) as an input asset, so you can annotate what your application sees in production. You select the text and metadata with a SQL query, and the recipe removes duplicates and draws a random sample. |
+
 ### Services
 
 Services run in the background, and people open them in a browser after
