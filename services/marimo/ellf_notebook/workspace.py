@@ -34,7 +34,7 @@ NFS_SUBDIR = "marimo"
 
 DEFAULT_WORKSPACE = "default"
 
-_NAME_RE = re.compile(r"^[\w-]+$")
+_NAME_RE = re.compile(r"^[\w\u064B-\u065F\u0670-]+$")
 
 # The workspace and notebook names come from a form and are added to a file
 # path, so they're validated instead of being rewritten. A rejected name is a
